@@ -43,6 +43,10 @@ See the `INSTALLATION.md` file for detailed setup instructions.
 
 Refer to `USAGE.md` for instructions on running the system and interpreting the results.
 
+## Team
+
+Built by [Saleh Abd Elrahman](https://github.com/Saleh-Abd-Elrahman), [Anna Shats](https://github.com/Anna-Shats) and [Els Aleksandra Vaks](https://github.com/evaks1).
+
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
