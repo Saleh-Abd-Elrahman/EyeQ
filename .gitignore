@@ -31,3 +31,6 @@ wheels/
 # OS specific
 .DS_Store
 Thumbs.db
+
+# Generated reports
+analytics_reports/
