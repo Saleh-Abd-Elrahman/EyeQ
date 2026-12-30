@@ -45,7 +45,7 @@ Refer to `USAGE.md` for instructions on running the system and interpreting the 
 
 ## Team
 
-Built by [Saleh Abd Elrahman](https://github.com/Saleh-Abd-Elrahman), [Anna Shats](https://github.com/Anna-Shats) and [Els Aleksandra Vaks](https://github.com/evaks1).
+Built by [Saleh Abd Elrahman](https://github.com/Saleh-Abd-Elrahman), [Anna Shats](https://github.com/Anna-Shats), [Els Aleksandra Vaks](https://github.com/evaks1) and [claramouzannarr](https://github.com/claramouzannarr).
 
 ## License
 
